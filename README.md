@@ -5,6 +5,11 @@
   🎯 <i>À la recherche d'une alternance en cybersécurité</i>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/wouagam-harold-8a6018189"><img src="https://img.shields.io/badge/LinkedIn-Wouagam_Harold-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:wouagamharold@gmail.com"><img src="https://img.shields.io/badge/Email-wouagamharold@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
 ---
 
 ### 🔐 Projets
@@ -34,4 +39,4 @@
 </p>
 
 ---
-<p align="center"><i>« Comprendre l'attaque pour mieux défendre. »</i></p>
+<p align="center">📫 <a href="mailto:wouagamharold@gmail.com">wouagamharold@gmail.com</a> · <a href="https://www.linkedin.com/in/wouagam-harold-8a6018189">LinkedIn</a><br><i>« Comprendre l'attaque pour mieux défendre. »</i></p>
