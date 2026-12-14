@@ -16,7 +16,7 @@
 
 | Projet | Domaine | Ce que ça montre |
 |---|---|---|
-| 🛡️ **[SIEM](https://github.com/Harold-cyberlab/SIEM)** | SOC · détection · GRC | Lab SOC sous Wazuh : Active Directory, VLAN, FortiGate, règles de détection reliées à MITRE ATT&CK, scénarios d'attaque (brute force, SSH, LSASS…) et gestion des incidents selon ITIL (priorités, SLA, playbooks) |
+| 🛡️ **[SIEM](https://github.com/Harold-cyberlab/SIEM)** | SOC · détection · GRC | Lab SOC sous Wazuh : Active Directory, VLAN, FortiGate, règles de détection reliées à MITRE ATT&CK, scénarios d'attaque (brute force, SSH, ) et gestion des incidents selon ITIL (priorités, SLA, playbooks) |
 | 📋 **[Analyse EBIOS RM](https://github.com/Harold-cyberlab/SIEM/tree/main/ebios-rm)** | GRC · gestion du risque | Analyse de risques EBIOS Risk Manager (méthode ANSSI) : les 5 ateliers, scénarios de risque et plan de traitement, reliés aux détections du SIEM |
 
 ### 🧠 Compétences
