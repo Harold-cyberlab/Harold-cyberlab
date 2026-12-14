@@ -2,7 +2,7 @@
 <p align="center">
   <b>Étudiant en Master  Systèmes, Réseaux & Cybersécurité</b><br>
   SOC & détection · GRC & conformité · Gestion de projet IT<br>
-  🎯 <i>À la recherche d'une alternance en cybersécurité</i>
+   <i>À la recherche d'une alternance ou stage </i>
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 
 ---
 
-### 🔐 PROJET
+### PROJET
 
 | Projet | Domaine | Ce que ça montre |
 |---|---|---|
 | 🛡️ **[SIEM](https://github.com/Harold-cyberlab/SIEM)** | SOC · détection · GRC | Lab SOC sous Wazuh : Active Directory, VLAN, FortiGate, règles de détection reliées à MITRE ATT&CK, scénarios d'attaque (brute force, SSH, LSASS…) et gestion des incidents selon ITIL (priorités, SLA, playbooks) |
 
-### 🧠 Compétences
+###  Compétences
 
 **🛡️ SOC & détection**<br>
 Wazuh (SIEM), règles de détection, MITRE ATT&CK, journaux Windows & Sysmon, analyse d'alertes, réponse à incident
