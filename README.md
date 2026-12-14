@@ -2,7 +2,7 @@
 <p align="center">
   <b>Étudiant en Master 2 Systèmes, Réseaux & Cybersécurité</b><br>
   SOC & détection · GRC & conformité · Gestion de projet IT<br>
-  🎯 <i>À la recherche d'une alternance en cybersécurité</i>
+  🎯 <i>À la recherche d'une Alternance/Stage en cybersécurité</i>
 </p>
 
 <p align="center">
