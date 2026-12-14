@@ -1,8 +1,8 @@
 <h1 align="center">Harold — Cybersécurité 🛡️</h1>
 <p align="center">
-  <b>Étudiant en Master  Systèmes, Réseaux & Cybersécurité</b><br>
+  <b>Étudiant en Master 2 Systèmes, Réseaux & Cybersécurité</b><br>
   SOC & détection · GRC & conformité · Gestion de projet IT<br>
-   <i>À la recherche d'une alternance ou stage </i>
+  🎯 <i>À la recherche d'une alternance en cybersécurité</i>
 </p>
 
 <p align="center">
@@ -12,13 +12,14 @@
 
 ---
 
-### PROJET
+### 🔐 Projets
 
 | Projet | Domaine | Ce que ça montre |
 |---|---|---|
 | 🛡️ **[SIEM](https://github.com/Harold-cyberlab/SIEM)** | SOC · détection · GRC | Lab SOC sous Wazuh : Active Directory, VLAN, FortiGate, règles de détection reliées à MITRE ATT&CK, scénarios d'attaque (brute force, SSH, LSASS…) et gestion des incidents selon ITIL (priorités, SLA, playbooks) |
+| 📋 **[Analyse EBIOS RM](https://github.com/Harold-cyberlab/SIEM/tree/main/ebios-rm)** | GRC · gestion du risque | Analyse de risques EBIOS Risk Manager (méthode ANSSI) : les 5 ateliers, scénarios de risque et plan de traitement, reliés aux détections du SIEM |
 
-###  Compétences
+### 🧠 Compétences
 
 **🛡️ SOC & détection**<br>
 Wazuh (SIEM), règles de détection, MITRE ATT&CK, journaux Windows & Sysmon, analyse d'alertes, réponse à incident
