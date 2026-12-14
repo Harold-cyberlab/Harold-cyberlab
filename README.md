@@ -36,16 +36,7 @@ ITIL 4 , méthodes Agile, documentation, indicateurs (KPI)
 **⚙️ Outils & scripts**<br>
 Notions (Python, Bash, PowerShell), Git, VMware, Kali Linux
 
-<p>
-  <img src="https://img.shields.io/badge/Wazuh-3A9CE8?style=flat-square&logo=wazuh&logoColor=white">
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=flat-square">
-  <img src="https://img.shields.io/badge/ISO_27001-005BBB?style=flat-square">
-  <img src="https://img.shields.io/badge/ITIL_4-F39200?style=flat-square">
-  <img src="https://img.shields.io/badge/Active_Directory-0078D6?style=flat-square&logo=windows&logoColor=white">
-  <img src="https://img.shields.io/badge/FortiGate-EE3124?style=flat-square&logo=fortinet&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-</p>
+
 
 ---
 <p align="center">📫 <a href="mailto:wouagamharold@gmail.com">wouagamharold@gmail.com</a> · <a href="https://www.linkedin.com/in/wouagam-harold-8a6018189">LinkedIn</a><br><i>« Comprendre l'attaque pour mieux défendre. »</i></p>
