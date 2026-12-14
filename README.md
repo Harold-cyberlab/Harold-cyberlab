@@ -37,6 +37,3 @@ ITIL 4 , méthodes Agile, documentation, indicateurs (KPI)
 Notions (Python, Bash, PowerShell), Git, VMware, Kali Linux
 
 
-
----
-<p align="center">📫 <a href="mailto:wouagamharold@gmail.com">wouagamharold@gmail.com</a> · <a href="https://www.linkedin.com/in/wouagam-harold-8a6018189">LinkedIn</a><br><i>« Comprendre l'attaque pour mieux défendre. »</i></p>
