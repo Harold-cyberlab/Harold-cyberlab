@@ -12,7 +12,7 @@
 
 ---
 
-### 🔐 Projet phare
+### 🔐 PROJET
 
 | Projet | Domaine | Ce que ça montre |
 |---|---|---|
