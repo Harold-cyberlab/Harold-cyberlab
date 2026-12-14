@@ -31,10 +31,10 @@ Active Directory, Windows Server, Linux, VLAN, FortiGate, TCP/IP, MFA, DNS
 ISO/IEC 27001, NIS2, RGPD, EBIOS RM, analyse de risques, politiques de sécurité
 
 **📋 Gestion de projet IT**<br>
-ITIL 4 (gestion des incidents, des changements, des problèmes, niveaux de service / SLA), méthodes Agile, documentation, indicateurs (KPI)
+ITIL 4 , méthodes Agile, documentation, indicateurs (KPI)
 
 **⚙️ Outils & scripts**<br>
-Bases (Python, Bash, PowerShell), Git, VMware, Kali Linux
+Notions (Python, Bash, PowerShell), Git, VMware, Kali Linux
 
 <p>
   <img src="https://img.shields.io/badge/Wazuh-3A9CE8?style=flat-square&logo=wazuh&logoColor=white">
