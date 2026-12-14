@@ -25,7 +25,7 @@
 Wazuh (SIEM), règles de détection, MITRE ATT&CK, journaux Windows & Sysmon, analyse d'alertes, réponse à incident
 
 **🖧 Systèmes & réseaux**<br>
-Active Directory, GPO, Windows Server, Linux, VLAN & segmentation, FortiGate, TCP/IP, durcissement
+Active Directory, Windows Server, Linux, VLAN, FortiGate, TCP/IP, MFA, DNS
 
 **📜 GRC (gouvernance, risque, conformité)**<br>
 ISO/IEC 27001, NIS2, RGPD, EBIOS RM, analyse de risques, politiques de sécurité
@@ -34,7 +34,7 @@ ISO/IEC 27001, NIS2, RGPD, EBIOS RM, analyse de risques, politiques de sécurit�
 ITIL 4 (gestion des incidents, des changements, des problèmes, niveaux de service / SLA), méthodes Agile, documentation, indicateurs (KPI)
 
 **⚙️ Outils & scripts**<br>
-Python, Bash, PowerShell, Git, VMware, Kali Linux
+Bases (Python, Bash, PowerShell), Git, VMware, Kali Linux
 
 <p>
   <img src="https://img.shields.io/badge/Wazuh-3A9CE8?style=flat-square&logo=wazuh&logoColor=white">
