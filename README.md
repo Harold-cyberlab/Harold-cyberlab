@@ -1,6 +1,6 @@
 <h1 align="center">Harold — Cybersécurité 🛡️</h1>
 <p align="center">
-  <b>Étudiant en Master 2 Systèmes, Réseaux & Cybersécurité</b><br>
+  <b>Étudiant en Master  Systèmes, Réseaux & Cybersécurité</b><br>
   SOC & détection · GRC & conformité · Gestion de projet IT<br>
   🎯 <i>À la recherche d'une Alternance/Stage </i>
 </p>
